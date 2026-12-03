@@ -1,0 +1,3 @@
+[{"capability":"code","source":"archive","outcome":"migrate","status":"done","next_action":"none"},
+{"capability":"schema/records/auth","source":"none detected","outcome":"n/a","status":"absent","next_action":"none"},
+{"capability":"inquiry form (mailto)","source":"src/routes/index.tsx","outcome":"preserved","status":"done","next_action":"none"}]

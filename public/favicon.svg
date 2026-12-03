@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <defs>
+    <linearGradient id="marketdoor-bg" x1="6" y1="4" x2="58" y2="60" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#4F46E5" />
+      <stop offset="55%" stop-color="#6366F1" />
+      <stop offset="100%" stop-color="#8B5CF6" />
+    </linearGradient>
+  </defs>
+  <rect width="64" height="64" rx="16" fill="url(#marketdoor-bg)" />
+  <g transform="translate(10 10)">
+    <path d="M4 39V5L22 20 40 5v34H29V23l-7 6-7-6v16H4Z" fill="#FFFFFF" />
+    <path d="m22 30 7-6v15l-7 3V30Z" fill="#F5C451" />
+  </g>
+</svg>
